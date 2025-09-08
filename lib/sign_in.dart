@@ -18,7 +18,7 @@ class SignInPage extends StatelessWidget {
               borderRadius: BorderRadius.vertical(top: Radius.circular(30)),
             ),
             child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
+              mainAxisAlignment: MainAxisAlignment.center,   //everything in the center box ,button etc
               children: [
                 const Text(
                   "Sign In",
@@ -37,7 +37,7 @@ class SignInPage extends StatelessWidget {
                 ),
                 const SizedBox(height: 15),
                 TextField(
-                  obscureText: true,
+                  obscureText: true,           //pass hide takbe
                   decoration: const InputDecoration(
                     labelText: "Password",
                     border: OutlineInputBorder(),
@@ -48,19 +48,21 @@ class SignInPage extends StatelessWidget {
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.purple,
                     foregroundColor: Colors.white, 
+                  
                     minimumSize: const Size(double.infinity, 50),
                   ),
                   onPressed: () {},
                   child: const Text("Sign In"),
                 
+                
                 ),
                 const SizedBox(height: 15),
-                Row(
+                Row(                                                  //ek line e sajanu hoy 
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     const Text("Don’t have an account? "),
-                    GestureDetector(
-                      onTap: () {
+                    GestureDetector(                               //  click juggo kore tule
+                      onTap: () {                                   // user tap korle then kaj korbe
                         Navigator.pushNamed(context, "/signup");
                       },
                       child: const Text(
