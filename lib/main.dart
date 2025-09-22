@@ -1,4 +1,3 @@
-import 'package:demo/pages/note_page.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'sign_in.dart';
@@ -22,9 +21,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: NotePage(),
+      home: SignUpPage(),
       debugShowCheckedModeBanner: false,
-      initialRoute: "/note_page",   //signin
+      initialRoute: "/signin",   //signin
       routes: {
         "/signin": (context) => const BackgroundWrapper(child: SignInPage()),
         "/signup": (context) => const BackgroundWrapper(child: SignUpPage()),
@@ -47,7 +46,7 @@ class BackgroundWrapper extends StatelessWidget {
           Positioned.fill(              //pura screen jure background image bosanu
             child: Image.asset(
              'assets/background.png',
-              fit: BoxFit.cover,        // image screen এর সাথে fit হবে।
+              fit: BoxFit.cover,        
             ),
           ),
 
